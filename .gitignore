@@ -1,0 +1,9 @@
+# 원본 평문 일정 파일은 Git(Public GitHub Pages)에 절대 올리지 않습니다.
+src/
+
+# 기타 임시·환경 파일
+.env
+.env.*
+*.bak
+.DS_Store
+Thumbs.db
