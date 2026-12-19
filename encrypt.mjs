@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * src/index.html 을 AES-256-GCM (PBKDF2-HMAC-SHA256)으로 암호화하여
+ * .info.html 을 AES-256-GCM (PBKDF2-HMAC-SHA256)으로 암호화하여
  * GitHub Pages 배포용 단일 index.html 을 생성합니다.
  *
  * 사용법:
@@ -14,7 +14,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const INPUT_PATH = path.join(__dirname, "src", "index.html");
+const INPUT_PATH = path.join(__dirname, ".info.html");
 const OUTPUT_PATH = path.join(__dirname, "index.html");
 const ITERATIONS = 600_000;
 const SALT_BYTES = 16;
@@ -417,7 +417,7 @@ function main() {
   const outputHtml = buildLockHtml(bundle);
   fs.writeFileSync(OUTPUT_PATH, outputHtml, "utf8");
   console.log(`암호화 완료: ${OUTPUT_PATH} (${outputHtml.length.toLocaleString()} bytes)`);
-  console.log("원본(src/index.html) 복호화 일치 검증 통과.");
+  console.log("원본(.info.html) 복호화 일치 검증 통과.");
 }
 
 main();

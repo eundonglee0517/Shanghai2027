@@ -1,6 +1,6 @@
 ﻿<#
 .SYNOPSIS
-  src\index.html 을 AES-256-GCM 으로 암호화해 배포용 index.html 을 생성합니다.
+  .info.html 을 AES-256-GCM 으로 암호화해 배포용 index.html 을 생성합니다.
   비밀번호는 화면에 표시되지 않으며 파일이나 명령 이력에 남지 않습니다.
 #>
 [CmdletBinding()]
@@ -9,8 +9,8 @@ param()
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
-if (-not (Test-Path ".\src\index.html")) {
-    Write-Error "원본 파일(src\index.html)이 없습니다."
+if (-not (Test-Path ".\.info.html")) {
+    Write-Error "원본 파일(.info.html)이 없습니다."
     exit 1
 }
 

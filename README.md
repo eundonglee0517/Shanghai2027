@@ -2,12 +2,12 @@
 
 여행 멤버만 비밀번호를 입력해 열람할 수 있도록 **AES-256-GCM (PBKDF2-HMAC-SHA256, 600,000회)** 으로 암호화된 정적 페이지입니다.
 
-- 원본 평문 파일(`src/index.html`)은 `.gitignore`로 제외되어 Git에 올라가지 않습니다.
+- 원본 평문 파일(`.info.html`)은 `.gitignore`로 제외되어 Git에 올라가지 않습니다.
 - 배포되는 `index.html`에는 암호문과 비밀번호 입력 화면만 포함되며, 브라우저(HTTPS)에서만 복호화됩니다.
 
 ## 일정 수정 및 배포 방법
 
-1. 로컬의 `src\index.html`을 수정합니다.
+1. 로컬의 `.info.html`을 수정합니다.
 2. 암호화 빌드 실행 (비밀번호는 화면에 표시되지 않음):
    ```powershell
    .\build.cmd

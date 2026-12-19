@@ -1,5 +1,5 @@
-# 원본 평문 일정 파일은 Git(Public GitHub Pages)에 절대 올리지 않습니다.
-src/
+# 원본 평문 파일(.info.html)은 Git(Public GitHub Pages)에 절대 올리지 않습니다.
+.info.html
 
 # 기타 임시·환경 파일
 .env
@@ -7,3 +7,6 @@ src/
 *.bak
 .DS_Store
 Thumbs.db
+
+# 로컬 전용 업데이트 메모 (.날짜.txt)
+.[0-9]*.txt
